@@ -1,0 +1,553 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700");
+:root {
+  --opensans: "Opens Sans", sans-serif;
+  --cor-padrao: #010326;
+  --segunda-cor: #150140; 
+  --box-shadow1: 0 2px 5px rgba(0,0,0, 1.2);
+}
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+	background: var(--cor-padrao);
+}
+html {
+  scrollbar-width: none;
+  font-size: 62.5%; 
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  background: linear-gradient(45deg, var(--cor-padrao), #150140, var(--cor-padrao));
+  z-index: 1;
+}
+#logo {
+  width: 3rem;
+  fill: white;
+}
+#tit {
+  font-family: "Inter", sans-serif;
+  color: white;
+  font-size: 3rem;
+}
+.menu {
+  display: flex;
+  gap: 8px;
+  
+}
+#bars {
+  
+  display: none;
+  fill: white;
+}
+.opcoes {
+  display: flex;
+  flex-direction: row;  
+  margin-left: 12px;
+  font-size: clamp(10px, 1.5rem, 90px);
+}
+.dropdown {
+ 
+  button {
+    font-family: var(--opensans);
+    font-weight: 500;
+    border: none;
+    color: white;
+    padding: 1rem;
+    background-color: transparent;
+  }
+}
+.dropdown button:hover {
+  background: rgba(0, 0, 0, 0.4);
+
+}
+.dropdown-menu {
+  border-radius: 15%;
+  margin-bottom: 8px;
+  background: linear-gradient(45deg, var(--cor-padrao), #150140, var(--cor-padrao)); 
+  
+  
+  li {
+    border-radius: 15%; 
+    
+  }
+  a {
+    border-radius: 15%;
+    font-size: 1.4rem;
+    color: white;
+    padding: 1rem;
+  }
+  
+}
+.dropdown-item {
+  font-size: 1.4em;  
+}
+/* HOME */
+.home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  height: calc(80vh - 70px);
+  background-image: url("https://pefmbddiag.blob.core.windows.net/cdn-blog-pi/output/img/content/image-1752866321669.webp");
+  background-size: cover;
+  background-position: center;
+}
+.frase-home {
+  font-size: clamp(20px, 3vw, 90px);
+  font-family: var(--opensans);
+  font-weight: 900;
+  color: white;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+#p-home {
+  font-size: clamp(16px, 1.8vw, 32px);
+  color: #FFFFFF;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+/* input */
+.search {
+  outline: 0;
+  border-radius: 30px;
+  border: 2px solid rgba(255,255,255, 0.5);
+  font-size: clamp(14px, 2vw, 32px);
+  max-width: 350px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.3);
+/* semi-transparent */
+  backdrop-filter: blur(10px)  brightness(1.2); 
+/*Cria tipo uma luz*/
+  padding: 1.2rem;
+    padding-right: 2.5em;
+/* Padding no fundo á direita*/
+  
+    &:active {
+      border: 0;
+  }
+  
+}
+.search-home {
+  position: relative;
+}
+.search-home i {
+  position: absolute;
+  font-size: 1.5em;
+  right: 0.8em;
+/* espaco a direita*/
+  color: rgba(255,255,255, 0.8);
+  background: rgba(250,255,255, 0);
+  top: 50%;
+  left: 86%;
+  transform: translateY(-50%);
+}
+.tit-body {
+  font-family: var(--opensans);
+  font-weight: 600;
+  text-align: left;
+  padding-top: 2rem;
+  padding-left: 2.2rem;
+  color: white; 
+  opacity: 0.7;
+  
+}
+.cartoes-artistas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 1.5rem;
+  padding: 2rem 2rem;
+  background: var(--cor-padrao);
+}
+.img-badge {
+  position: relative;
+}
+.cartoes-artistas .badge {
+  position: absolute;
+  top: 7%;
+  right: 5%;
+  font-size: 1rem;
+  text-shadow: rgba(0,0,0,0.2);
+}
+.cartoes-artistas img {
+  width: clamp(190px, 3vw, 250px);
+  height: 170px;
+  background-position: top;
+  border-radius: 15% 15% 0% 0%;
+}
+.cartoes-artistas .name {
+  color: white;
+  text-align: center;
+  font-size: 1.8rem;
+}
+.cartoes-artistas .card {
+  background: linear-gradient(to top, #150140, #AB47BC, #150140);
+  border-radius: 15%;
+  padding-bottom: 0.8rem;
+  box-shadow: var(--box-shadow1);
+}
+.cartoes-artistas a {
+  display: block;
+  margin: auto;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+.cartoes-artistas .btn {
+  border: 2px solid white;
+  background: white;
+  color: #150140;
+  
+  &:hover {
+   background: #150140;
+   color: white;
+  }
+}
+.plans {
+  font-family: var(--opensans);
+  display: flex;
+  flex-wrap: wrap;
+  background: var(--cor-padrao);
+  gap: 1.5rem;
+  flex-direction: row;
+  justify-content: space-evenly;
+  
+}
+.plans .card {
+  width: clamp(280px, 30vw, 350px);
+  position: relative;
+  background: var(--segunda-cor);
+  padding: 1.8rem;
+  box-shadow: var(--box-shadow1);
+  text-align: center;
+  border-radius: 15%;
+  overflow: hidden;
+}
+.plans .card .badge {
+  transform: rotate(45deg);
+  width: 100%;
+  position: absolute;
+  top: 10%;
+  right: -35%;
+  font-size: 1.3rem;
+  
+}
+.plans .tit-plans {
+  text-transform: uppercase;
+  font-weight: 600;
+  color: white;
+  font-size: clamp(10px, 1rem + 1vw, 55px);
+}
+.plans .preco {
+  font-family: "Inter", sans-serif;
+  font-size: clamp(10px, 5rem + 1vw, 100px);
+  color: #FFAB00;
+  text-shadow: var(--box-shadow1);
+}
+.plans ul {
+  list-style-type: none;
+  text-align: start;
+}
+.plans li {
+  color: white;
+  font-size: clamp(1.5rem, 1vw, 3rem);
+}
+.plans li::before {
+  content: "✔";
+  color: #00C853; /* Cor personalizada */
+  font-weight: bold;
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+
+}
+.plans a {
+  display: block;
+  margin: auto;
+  font-weight:  600;
+  padding: 1rem 1.8rem;
+  font-size: 1.6rem;
+  width: fit-content;
+}
+.main-static {
+  margin: 4rem 1rem;
+}
+.static {
+  background: transparent;
+  display: flex;
+  height: fit-content;
+  justify-content: space-evenly;
+  flex-direction: row;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.static .card {
+  width: clamp(280px, 30vw, 350px);
+  height: clamp(280px, 30vw, 350px);
+  background: var(--segunda-cor);
+  box-shadow: var(--box-shadow1);
+  color: white;
+  transition: transform 0.3s ease; 
+}
+.static .card:hover {
+  transform: translate(0px, -3px);
+  box-shadow: 0px 5px 8px rgba(255,255,255, 0.2);
+}
+.static .card-body {
+  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.ofertas {
+  display: flex;
+  gap: 1.6rem;
+  flex-direction: column;
+  align-items: center;
+  background: var(--segunda-cor);
+  box-shadow: var(--box-shadow1);
+  margin: auto; 
+  margin-auto: 4rem;
+  text-align: center;
+  width: clamp(310px, 45vw, 550px);
+  padding: 0;
+  border-radius: 20px;
+  border-bottom: 8px solid white;
+  color: white;
+}
+.ofertas-body {
+  padding: 2.5rem;
+}
+.ofertas-body > h1 {
+  font-size: clamp(25px, 2vw, 80px);
+}
+.ofertas-body > p {
+  font-size: 1.6rem;
+  font-weight: 500;
+  
+}
+.ofertas-body .form {
+  width: fit-content;
+  margin: auto;
+}
+.ofertas-body .form input {
+  font-family: "Inter", sans-serif;
+  font-size: 1.6rem; 
+  padding-left: 5px;
+  margin-bottom: 1rem;
+  margin: 0;
+  border-radius: 1rem;
+  border: none;
+  
+}
+.ofertas-body .form input:focus {
+  border: 2px solid rgba(0,0,0, 0.4);
+  outline: 1px;
+}
+.ofertas-body .form p {
+  font-size: 1.6rem;
+  text-align: left;
+  padding: 0;
+  margin: 0;
+}
+.ofertas-body #botao-enviar {
+  display: block;
+  margin: auto;
+  padding: 0.7rem 2rem;
+  
+  border: 1px solid white;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  flex-flow: row wrap;
+  background: var(--segunda-cor);
+  border-radius: 30px 30px 0  0;
+  border-top: 5px solid white;
+  margin-top: 5rem;
+}
+.footer-box  {
+  padding-top: 2rem;
+  font-size: 1.2rem;
+  color: white;
+}
+footer .redes {
+  display: flex;
+  align-items: center;
+  gap: 2.3rem;
+}
+
+footer .redes .fa-brands {
+  font-size: 2.2rem;
+  padding: 0.6rem;
+  color: white;
+  transition: transform 0.3s ease; 
+}
+footer .redes .fa-brands:hover {
+  transform: translate(0px, -5px);
+  
+}
+@media screen and (max-width: 700px) {
+  header {
+    position: relative;
+  }
+  .menu {
+   display: none;
+   width: 100vw;
+   position: absolute;
+   text-align: center;
+   top: 70px;
+   left: 0;
+   background: var(--cor-padrao);
+  }
+  #bars {
+    position: absolute;
+    left: 89vw;
+    display: block;
+    color: white;
+  }
+  .cartoes-artistas {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+  }
+  .cartoes-artistas .card {
+    margin-bottom: 1.6rem;
+  }
+}
+.msc {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: 1fr 1fr;
+  font-family: var(--opensans);
+  padding-bottom: 4rem;
+}
+.msc-ouvidos {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  width: fit-content;
+  gap: 0.8rem;
+  margin-top: 15px;
+  padding: 1.2rem 2.5rem;
+  color: white;
+  border-radius: 40px;
+  box-shadow: var(--box-shadow1);
+}
+.msc-ouvidos > svg {
+  background: var(--segunda-cor);
+  fill: rgba(255,255,255, 0.7);
+  padding: 1rem;
+  border-radius: 12%;
+  width: 60px;
+  height: 60px;
+}
+
+@media screen and (min-width: 840px){
+	.home {
+	  display: flex;
+	  flex-direction: column;
+	  justify-content: center;
+	  text-align: center;
+	  align-items: center;
+	  height: calc(80vh - 70px);
+	  background-image: url("https://pefmbddiag.blob.core.windows.net/cdn-blog-pi/output/img/content/image-1752866321669.webp");
+	  background-size: contain;
+	  background-position: center;
+}
+
+  .msc {
+  display: flex;
+   flex-direction: column;
+  align-items: center;
+  margin: auto;
+  overflow: auto;
+  
+}
+ .msc-ouvidos {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  width: fit-content;
+  gap: 1.2rem;
+  margin-top: 15px;
+  padding: 1.2rem 2.5rem;
+  color: white;
+  border-radius: 40px;
+  box-shadow: var(--box-shadow1);
+  
+}
+ .msc-ouvidos > svg {   
+  width: 80px;
+  float: left;
+ 
+ 
+  
+  }
+  
+}
+@media screen and (max-width: 440px) {
+	header {
+  position: sticky;
+  top: 0;
+  
+  }
+  .cartoes-artistas .card  {
+    display: flex;
+    width: clamp(275px, 85vw, 415px);
+    height: 200px;
+    flex-direction: row;
+    padding: 0.8rem;
+  }
+  .cartoes-artistas img {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 160px;
+    background-position: center;
+    border-radius: 15%;
+    object-fit: cover;
+  }
+  .cartoes-artistas .card-body .name {
+    font-size: 1.5rem;
+  }
+  .img-badge {
+  position: relative;
+}
+.cartoes-artistas .badge {
+  position: absolute;
+  top: 7%;
+  right: 8%;
+  font-size: 1rem;
+  text-shadow: rgba(0,0,0,0.2);
+}
+ .msc {
+  display: block;
+  flex-direction: column;
+  margin: auto;
+  
+}
+ .msc-ouvidos {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 100vw;
+  gap: 1.2rem;
+  margin-top: 15px;
+  padding: 1.2rem 2.5rem;
+  color: white;
+  border-radius: 0;
+  box-shadow: var(--box-shadow1);
+   overflow: hidden;
+}
+ .msc-ouvidos > svg {
+  display: none;
+  }
+}
